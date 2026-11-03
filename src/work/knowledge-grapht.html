@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Knowledge Grapht — Thomas Rife</title>
+    <link rel="stylesheet" href="../header.css" />
+    <link rel="stylesheet" href="../../index.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="site-name" href="../../index.html">thomas rife</a>
+        <ul class="nav-links">
+          <li><a href="../../index.html">home</a></li>
+          <li><a href="index.html">work</a></li>
+          <li><a href="../about/about.html">about</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="section container" style="padding-top: var(--space-1)">
+      <a href="index.html" class="back-link" aria-label="Back to work"
+        >&#8249;</a
+      >
+    </section>
+
+    <section class="intro">
+      <img
+        src="../../assets/knowledge-grapht/KGLogo.png"
+        alt="Knowledge Grapht logo"
+        class="profile-img"
+      />
+      <h1 class="intro-statement" style="margin-top: 24px; text-align: center">
+        Knowledge Grapht
+      </h1>
+      <p class="intro-body" style="text-align: center; max-width: 70ch">
+        I designed and built a classroom-ready study platform that turns course
+        material into adaptive practice. The system gives students a visual map
+        of what they know and gives instructors better control over how review
+        happens.
+      </p>
+    </section>
+
+    <section class="section container">
+      <h2 class="section-title">project overview</h2>
+      <div class="card">
+        <div class="card-body">
+          <ul class="meta-list">
+            <li>
+              <span class="meta-label">role:</span> full-stack developer, ai
+              engineer, designer
+            </li>
+            <li><span class="meta-label">years:</span> july 2025 to present</li>
+            <li>
+              <span class="meta-label">stack:</span> Next.js, React, Supabase,
+              Vercel
+            </li>
+            <li><span class="meta-label">venue:</span> asee conference</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2 class="section-title">details</h2>
+      <div class="card">
+        <div class="card-body">
+          <ul style="margin: 0; padding-left: 1.1rem">
+            <li>
+              Connected student and instructor experiences so practice and
+              lesson planning live in the same system.
+            </li>
+            <li>
+              Replaced linear study lists with a visual knowledge graph so
+              topics feel navigable instead of buried.
+            </li>
+            <li>
+              Built question generation flows that adapt to where a student is
+              in the graph and what they need to review next.
+            </li>
+            <li>
+              Created class, lesson, and topic management tools with real-time
+              updates for instructors.
+            </li>
+            <li>
+              Iterated on the interface through testing with students and
+              faculty to reduce study friction.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2 class="section-title">student flow</h2>
+      <p class="about-body" style="margin-top: 0; max-width: 64ch">
+        The student side is built around a simple path: sign in, join a class,
+        move through instructor-curated lessons and review questions, take
+        personalized review quizzes and navigate the graph based on performance.
+      </p>
+      <div class="screen-grid screen-grid--student">
+        <a
+          class="card screen-card"
+          href="../../assets/knowledge-grapht/login.PNG"
+        >
+          <div class="screen-media screen-media--portrait">
+            <img
+              class="screen-image screen-image--contain"
+              src="../../assets/knowledge-grapht/login.PNG"
+              alt="Knowledge Grapht login screen"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Login</h3>
+            <p>Simple entry point into the student mobile app.</p>
+          </div>
+        </a>
+
+        <a
+          class="card screen-card"
+          href="../../assets/knowledge-grapht/lessons.PNG"
+        >
+          <div class="screen-media screen-media--portrait">
+            <img
+              class="screen-image screen-image--contain"
+              src="../../assets/knowledge-grapht/lessons.PNG"
+              alt="Knowledge Grapht lessons view"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Lessons</h3>
+            <p>
+              Structured lesson browsing that shows which topics from the
+              knowledge graph are tested.
+            </p>
+          </div>
+        </a>
+
+        <a
+          class="card screen-card"
+          href="../../assets/knowledge-grapht/student-questions.PNG"
+        >
+          <div class="screen-media screen-media--portrait">
+            <img
+              class="screen-image screen-image--contain"
+              src="../../assets/knowledge-grapht/student-questions.PNG"
+              alt="Knowledge Grapht question view"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Question Flow</h3>
+            <p>
+              Instructor-curated and AI generated review questions tied to the
+              topics in the graph.
+            </p>
+          </div>
+        </a>
+
+        <a
+          class="card screen-card"
+          href="../../assets/knowledge-grapht/knowledgegraph.PNG"
+        >
+          <div class="screen-media screen-media--portrait">
+            <img
+              class="screen-image screen-image--contain"
+              src="../../assets/knowledge-grapht/knowledgegraph.png"
+              alt="Knowledge Grapht student graph"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Knowledge Graph</h3>
+            <p>
+              Topics shown as a study map, with prerequisite topics preceding
+              downstream ones. Each topic has a mastery value calculated from
+              quiz results.
+            </p>
+          </div>
+        </a>
+
+        <a
+          class="card screen-card"
+          href="../../assets/knowledge-grapht/causal-review.PNG"
+        >
+          <div class="screen-media screen-media--portrait">
+            <img
+              class="screen-image screen-image--contain"
+              src="../../assets/knowledge-grapht/causal-review.PNG"
+              alt="Knowledge Grapht causal review screen"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Causal Review</h3>
+            <p>
+              Review quizzes ranked by causal intervention, with downstream
+              effect ranked so students focus on concepts with the highest
+              impact.
+            </p>
+          </div>
+        </a>
+
+        <article class="card screen-card">
+          <div
+            class="screen-media screen-media--portrait"
+            src="../../assets/knowledge-grapht/causal-review.PNG"
+          ></div>
+          <div class="card-body">
+            <h3>Interventions</h3>
+            <p>
+              Reserved for the intervention views that show how the system
+              changes review paths and study recommendations.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2 class="section-title">instructor flow</h2>
+      <p class="about-body" style="margin-top: 0; max-width: 64ch">
+        The instructor side is web-first. It supports course setup, graph
+        editing, analytics, and review planning across entire classes rather
+        than a single student path.
+      </p>
+      <div class="screen-grid screen-grid--admin">
+        <a
+          class="card screen-card"
+          href="../../assets/knowledge-grapht/instructor-login.png"
+        >
+          <div class="screen-media screen-media--landscape">
+            <img
+              class="screen-image screen-image--contain"
+              src="../../assets/knowledge-grapht/instructor-login.png"
+              alt="Knowledge Grapht instructor login"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Instructor Login</h3>
+            <p>
+              Entry point for instructors before moving into course management
+              and analytics.
+            </p>
+          </div>
+        </a>
+
+        <a
+          class="card screen-card"
+          href="../../assets/knowledge-grapht/instructor-courses.png"
+        >
+          <div class="screen-media screen-media--landscape">
+            <img
+              class="screen-image screen-image--contain"
+              src="../../assets/knowledge-grapht/instructor-courses.png"
+              alt="Knowledge Grapht instructor courses"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Course Dashboard</h3>
+            <p>
+              High-level course view with access to classes, lessons, and review
+              planning.
+            </p>
+          </div>
+        </a>
+
+        <a
+          class="card screen-card"
+          href="../../assets/knowledge-grapht/instructor-lessons.png"
+        >
+          <div class="screen-media screen-media--landscape">
+            <img
+              class="screen-image screen-image--contain"
+              src="../../assets/knowledge-grapht/instructor-lessons.png"
+              alt="Knowledge Grapht instructor lessons"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Lesson Management</h3>
+            <p>
+              Instructor tools for organizing lessons and controlling the course
+              structure students move through.
+            </p>
+          </div>
+        </a>
+
+        <a
+          class="card screen-card"
+          href="../../assets/knowledge-grapht/instructor-questions.png"
+        >
+          <div class="screen-media screen-media--landscape">
+            <img
+              class="screen-image screen-image--contain"
+              src="../../assets/knowledge-grapht/instructor-questions.png"
+              alt="Knowledge Grapht instructor questions"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Question Controls</h3>
+            <p>
+              Admin-side controls for how generated questions are created,
+              reviewed, and surfaced to students.
+            </p>
+          </div>
+        </a>
+
+        <a
+          class="card screen-card"
+          href="../../assets/knowledge-grapht/instructor-graph.png"
+        >
+          <div class="screen-media screen-media--landscape">
+            <img
+              class="screen-image screen-image--contain"
+              src="../../assets/knowledge-grapht/instructor-graph.png"
+              alt="Knowledge Grapht instructor graph editor"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Graph Editor</h3>
+            <p>
+              Instructor-facing graph tools for mapping dependencies and shaping
+              how concepts connect.
+            </p>
+          </div>
+        </a>
+
+        <a
+          class="card screen-card"
+          href="../../assets/knowledge-grapht/instructor-metrics.png"
+        >
+          <div class="screen-media screen-media--landscape">
+            <img
+              class="screen-image screen-image--contain"
+              src="../../assets/knowledge-grapht/instructor-metrics.png"
+              alt="Knowledge Grapht instructor metrics"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Analytics and Mastery Tracking</h3>
+            <p>
+              Performance views that summarize recall, course progress, and
+              concept-level mastery over time.
+            </p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2 class="section-title">results</h2>
+      <div class="card">
+        <div class="card-body">
+          <ul style="margin: 0; padding-left: 1.1rem">
+            <li>Students reported less planning overhead before studying.</li>
+            <li>The graph made review feel more guided and less repetitive.</li>
+            <li>
+              Faculty interest pushed the project toward broader classroom use.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

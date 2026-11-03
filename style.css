@@ -1,0 +1,72 @@
+body {
+  max-width: 40rem;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #eeeeee;
+  background: #000;
+}
+
+h1 {
+  margin-bottom: 0;
+}
+h2 {
+  margin-top: 2rem;
+  font-size: 1.1rem;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+li {
+  margin-bottom: 0.75rem;
+}
+
+a {
+  color: inherit;
+}
+
+.meta {
+  color: #777;
+  font-size: 0.9em;
+  margin-left: 0.25rem;
+}
+
+/* experience: title / position rows like the resume */
+.job {
+  margin-bottom: 1.25rem;
+}
+.job .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+}
+.job .row .meta {
+  margin-left: 0;
+}
+.job p {
+  margin: 0.25rem 0 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    color: #1f1e1e;
+    background: #eeeeee;
+  }
+  .meta {
+    color: #4e4e4e;
+  }
+}
+.pubs {
+  list-style: none;
+  padding-left: 0;
+}
+.pubs li {
+  margin-bottom: 1.25rem;
+}
+.pubs .meta {
+  margin-left: 0;
+}
