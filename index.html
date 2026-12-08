@@ -9,7 +9,10 @@
   <body>
     <header>
       <h1>Thomas Rife</h1>
-      <p>causal inference, machine learning, and adaptive systems</p>
+      <p>
+        exploring the intersection of causal inference, cs education and machine
+        learning
+      </p>
       <p class="links">
         <a href="mailto:trife@ucsd.edu">email</a> ·
         <a href="https://github.com/thomas-rife">github</a> ·
@@ -49,6 +52,7 @@
               >ASEE Annual Conference &amp; Exposition, 2026</span
             >
           </li>
+
           <li>
             <a href="https://workshop-proceedings.icwsm.org/pdf/2026_43.pdf"
               >M4Health: A Multi-Modal, Multi-Domain, Multi-Platform, and
@@ -73,10 +77,28 @@
             <span class="meta">Loyola Marymount University</span>
           </div>
           <p>
-            adaptive learning platform used by 90+ students across 9 LMU CS
-            courses, with a Bayesian network model that prioritizes personalized
-            review topics
+            adaptive learning platform used by 90+ students across 9 CS courses
+            at LMU, implementing causal inference and Bayesian networks to
+            personalize concept review
           </p>
+          <div class="repo-links">
+            <a href="https://github.com/thomas-rife/knowledge-grapht-ciapi"
+              >causal inference api</a
+            >
+            ·
+            <a
+              href="https://github.com/thomas-rife/knowledge-grapht-student-app"
+              >student app</a
+            >
+            ·
+            <a href="https://github.com/thomas-rife/knowledge-grapht-admin"
+              >instructor web app</a
+            >
+            ·
+            <a href="https://github.com/thomas-rife/knowledge-grapht-backend"
+              >backend api</a
+            >
+          </div>
         </div>
 
         <div class="job">
@@ -104,8 +126,8 @@
             <span class="meta">Loyola Marymount University</span>
           </div>
           <p>
-            predicted per-residue protein flexibility from ESM2 embeddings under
-            severe class imbalance
+            designed and evaluated classification and regression models to
+            predict per-residue protein flexibility from ESM2 embeddings
           </p>
         </div>
 
@@ -119,8 +141,9 @@
             <span class="meta">Inglewood, CA</span>
           </div>
           <p>
-            mentored high schoolers connecting Python computer vision pipelines
-            with mixed reality prototypes
+            mentored high schoolers in computer science fundamentals, teaching
+            Python, Unity and local APIs, connecting Python computer vision
+            pipelines with mixed reality prototypes
           </p>
         </div>
 
@@ -157,40 +180,56 @@
       <section>
         <h2>projects</h2>
 
-        <div class="job">
-          <div class="row">
-            <strong
-              ><a href="https://github.com/thomas-rife/HyGen-Local-Server"
-                >HyGen</a
-              ></strong
+        <article class="project">
+          <h3>Cascade</h3>
+          <p>swiftui Jellyfin client for iOS and tvOS</p>
+          <div class="repo-links">
+            <a
+              href="https://github.com/thomas-rife/cascade"
+              aria-label="Cascade on GitHub"
+              >github</a
             >
-            <span class="meta">2026</span>
+            ·
+            <a href="https://testflight.apple.com/join/nHF7q7h3">testflight</a>
           </div>
+        </article>
+
+        <article class="project">
           <div class="row">
-            <em>text-to-terrain diffusion for Hytale</em>
-            <span class="meta">with August Wetterau and Brian Bowers</span>
+            <h3>HyGen</h3>
           </div>
           <p>
-            Hytale mod backed by a local terrain server; we trained the VAE,
-            U-Net, and ControlNet from scratch on a synthetic dataset, with
-            rule-based checks to keep generated terrain playable
+            text-to-terrain generation system for Hytale using a VAE, U-Net, and
+            ControlNet trained from scratch on synthetic terrain data, with
+            rule-based validation to ensure playability
           </p>
-        </div>
-        <!-- 
-        <div class="job">
-          <div class="row">
-            <strong
-              ><a href="projects/code-completion.html"
-                >[project name]</a
-              ></strong
+          <div class="repo-links">
+            <a
+              href="https://github.com/thomas-rife/hytale-terrain-generation"
+              aria-label="HyGen on GitHub"
+              >github</a
             >
-            <span class="meta">[year]</span>
           </div>
+        </article>
+
+        <article class="project">
           <div class="row">
-            <em>[short tagline]</em>
+            <h3>FleetForward</h3>
+            <span class="meta">3rd place at CGU Hacks</span>
           </div>
-          <p>[one-line description]</p>
-        </div> -->
+          <p>
+            web application leveraging local language models to help fleet
+            dispatchers compare routes based on operational efficiency and
+            community impact
+          </p>
+          <div class="repo-links">
+            <a
+              href="https://github.com/thomas-rife/fleet-forward"
+              aria-label="FleetForward on GitHub"
+              >github</a
+            >
+          </div>
+        </article>
       </section>
     </main>
   </body>

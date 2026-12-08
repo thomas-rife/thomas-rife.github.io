@@ -4,8 +4,8 @@ body {
   padding: 0 1rem;
   font-family: system-ui, sans-serif;
   line-height: 1.6;
-  color: #eeeeee;
-  background: #000;
+  color: #1f1e1e;
+  background: #eeeeee;
 }
 
 h1 {
@@ -33,33 +33,50 @@ a {
   margin-left: 0.25rem;
 }
 
-/* experience: title / position rows like the resume */
-.job {
+/* Shared spacing for experience and projects. */
+.job,
+.project {
   margin-bottom: 1.25rem;
 }
-.job .row {
+.job .row,
+.project .row {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
   flex-wrap: wrap;
   gap: 0 1rem;
 }
-.job .row .meta {
+.job .row .meta,
+.project .row .meta {
   margin-left: 0;
 }
-.job p {
+.job p,
+.project p {
   margin: 0.25rem 0 0;
 }
 
-@media (prefers-color-scheme: dark) {
+.project h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.project .repo-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.75rem;
+  margin: 0.25rem 0 0;
+}
+
+/* @media (prefers-color-scheme: dark) {
   body {
-    color: #1f1e1e;
-    background: #eeeeee;
+    color: #eeeeee;
+    background: #1f1e1e;
   }
   .meta {
-    color: #4e4e4e;
+    color: #aaaaaa;
   }
-}
+} */
+
 .pubs {
   list-style: none;
   padding-left: 0;
